@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    margin: 0;
+    font-family: "Roboto";
+}
+
+header, #hero {
+    background-color: #1F2937;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    padding: 8px 0;
+}
+
+.logo {
+    font-size: 24px;
+    color: #F9FAF8;
+}
+
+nav {
+    display: flex;
+    gap: 10px;
+    align-self: flex-end;
+}
+
+a {
+    text-decoration: none;
+}
+a, .text > p {
+    font-size: 18px;
+    color: #E5E7EB;
+}
+
+#hero {
+    display: flex;
+    justify-content: center;
+    gap: 64px;
+    padding-bottom: 100px;
+    /*padding: 100px 0;*/
+}
+
+h1 {
+    font-size: 48px;
+    font-weight: 900;
+    color: #F9FAF8;
+    margin: 0;
+    width: 350px;
+}
+
+.text > p {
+    max-width: 450px;
+}
+
+.text > button {
+    color: white;
+    font-size: 18px;
+    background-color: #3882F6;
+    border: 0;
+    padding: 8px 32px;
+    border-radius: 8px;
+}
+
+.right {
+    display: flex;
+    flex-direction: column;
+    flex-basis: 500px;
+}
+
+.image {
+    color: white;
+    background-color: gray;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+    /*padding: 0 180px;*/
+}
+
+.logo, nav {
+    margin-top: 16px;
+    margin-bottom: 100px;
+}
+
